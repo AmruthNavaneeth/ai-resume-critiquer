@@ -1,44 +1,23 @@
-# 📃 AI Resume Critiquer
+# AI Resume Critiquer
 
-An AI-powered web app to analyze resumes and provide actionable feedback tailored to your target job role.  
-Built with **Streamlit** and powered by **Groq's LLM API** for fast, accurate resume critique.
+An AI-powered resume evaluation web application built with **Python**, **Streamlit**, **Groq API**, and **PyPDF2**. Users can upload a resume in PDF or TXT format, optionally specify a target job role, and receive structured, actionable feedback to improve ATS compatibility, impact metrics, and formatting.
 
----
+## Features
+- **PDF & TXT Parsing:** Extracts text cleanly from uploaded resumes using `PyPDF2`.
+- **Role-Tailored Critique:** Evaluates resumes against an optional target job role or general software engineering standards.
+- **Fast LLM Inference:** Uses Groq's API for low-latency, structured resume analysis.
+- **Secure Configuration:** Loads API credentials via environment variables (`.env`).
 
-## 🚀 Features
+## Tech Stack
+- **Frontend / UI:** Streamlit
+- **Backend / Language:** Python 3.11+
+- **LLM Provider:** Groq API
+- **PDF Processing:** PyPDF2
+- **Environment Management:** python-dotenv
 
-- Upload your resume in **PDF or TXT** format
-- Optional input of the **target job role** for personalized feedback
-- AI-driven analysis focusing on:
-  - ✅ Content clarity and professionalism
-  - ✅ Skills presentation and alignment with job requirements
-  - ✅ Description of work experience and impact
-  - ✅ Suggestions for improving structure, wording, and formatting
-- Clean, user-friendly interface built with Streamlit
+## Local Setup
 
----
-
-## 📸 Demo
-
-### Upload Screen
-![Upload Screen](image1.png)
-
-### Analysis Output
-![Analysis Output](image2.png)
-
----
-
-## 🛠️ Getting Started
-
-### ✅ Prerequisites
-
-- Python 3.8 or higher
-- Groq API key — [Get yours here](https://groq.com/)
-
-### 📦 Installation
-
-1. **Clone the repository**
-
+1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/ai-resume-critiquer.git
+   git clone [https://github.com/AmruthNavaneeth/ai-resume-critiquer.git](https://github.com/AmruthNavaneeth/ai-resume-critiquer.git)
    cd ai-resume-critiquer
