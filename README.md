@@ -22,5 +22,8 @@ An AI-powered resume evaluation web application built with **Python**, **Streaml
    git clone [https://github.com/AmruthNavaneeth/ai-resume-critiquer.git](https://github.com/AmruthNavaneeth/ai-resume-critiquer.git)
    cd ai-resume-critiquer
 
-   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94e02a5d-b422-4194-895f-c67c39e44802" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d1ffbb44-2727-4acf-a733-ac9eeeca555a" />
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/79c96280-e838-409d-8d2a-b80050f92508" />
+
